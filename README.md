@@ -13,11 +13,11 @@ One unit of the FixMyStay hostel maintenance tracker, built with an AI assistant
 | Ticket operations: file, acknowledge, mark fixed, confirm, reopen | `src/service.ts` |
 | Storage contract and two implementations (memory, PostgreSQL) | `src/repo/` |
 
-Not in the bolt: screens, real push or email delivery (a recording stub stands in), college data, the monthly summary, the duplicate-ticket rule.
+Not in the bolt: screens, real push or email delivery (a recording stub stands in), college data, ratings, delay-reason notes, the monthly summary, the duplicate-ticket rule.
 
 ## Running the tests
 
-Needs Node 20+. PostgreSQL is optional: without it the tests run against the in-memory store only.
+Needs Node 22.12 or newer (the test runner requires it). PostgreSQL is optional: without it the tests run against the in-memory store only.
 
 ```bash
 npm install
